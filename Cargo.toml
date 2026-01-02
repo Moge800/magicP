@@ -1,0 +1,9 @@
+[package]
+name = "magicP"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+rust-ini = "0.21"
+dirs = "5.0"
